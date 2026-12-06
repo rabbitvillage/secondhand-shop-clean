@@ -1,0 +1,28 @@
+{
+  "name": "secondhand-clothing-commerce",
+  "private": true,
+  "packageManager": "pnpm@10.11.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "local:dev": "turbo dev --filter=@secondhand/backend --filter=@secondhand/storefront --filter=@secondhand/uploader --filter=@secondhand/launcher",
+    "build": "pnpm -r build",
+    "start": "turbo start",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "backend:seed": "turbo seed --filter=@secondhand/backend",
+    "backend:dev": "turbo dev --filter=@secondhand/backend",
+    "storefront:dev": "turbo dev --filter=@secondhand/storefront",
+    "uploader:dev": "turbo dev --filter=@secondhand/uploader",
+    "launcher:dev": "turbo dev --filter=@secondhand/launcher"
+  },
+  "devDependencies": {
+    "@medusajs/eslint-plugin": "2.16.0",
+    "eslint": "^9.39.4",
+    "jiti": "^2.7.0",
+    "prettier": "^3.2.5",
+    "turbo": "^2.10.4"
+  }
+}

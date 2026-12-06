@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>本機服務台｜示範寄售商店</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <p class="brand">示範寄售商店</p>
+        <nav class="header-nav" aria-label="服務台導覽">
+          <a aria-current="page" href="/">服務台</a>
+          <a href="/guide">業主操作手冊</a>
+          <span class="port-label">7114 埠</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <div class="title-row">
+        <div>
+          <p class="section-label">本機開發環境</p>
+          <h1>服務台</h1>
+        </div>
+        <button class="refresh-button" id="refresh-button" type="button">
+          重新檢查
+        </button>
+      </div>
+
+      <section class="service-grid" aria-label="本機服務">
+        <article class="service-card" data-service="storefront" data-state="checking">
+          <div class="status-line" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text">檢查中</span>
+          </div>
+          <h2>商店前台</h2>
+          <div class="card-footer">
+            <span class="service-port">8000 埠</span>
+            <a href="http://localhost:8000/dk" target="_blank" rel="noopener noreferrer">
+              開啟
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="backend" data-state="checking">
+          <div class="status-line" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text">檢查中</span>
+          </div>
+          <h2>梅杜莎後台</h2>
+          <div class="card-footer">
+            <span class="service-port">9000 埠</span>
+            <a href="http://localhost:9000/app" target="_blank" rel="noopener noreferrer">
+              開啟
+            </a>
+          </div>
+        </article>
+
+        <article class="service-card" data-service="uploader" data-state="checking">
+          <div class="status-line" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text">檢查中</span>
+          </div>
+          <h2>資料匯入工具</h2>
+          <div class="card-footer">
+            <span class="service-port">8100 埠</span>
+            <a href="http://localhost:8100" target="_blank" rel="noopener noreferrer">
+              開啟
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <div class="service-summary" aria-live="polite">
+        <p id="service-summary">正在確認服務狀態</p>
+        <time id="checked-at"></time>
+      </div>
+
+      <a class="guide-callout" href="/guide">
+        <span class="guide-callout-index" aria-hidden="true">指南</span>
+        <span>
+          <strong>查看業主操作手冊</strong>
+          <small>從商品上架、選物結帳、確認收款到售後缺口，一頁掌握。</small>
+        </span>
+        <span class="guide-callout-arrow" aria-hidden="true">→</span>
+      </a>
+    </main>
+
+    <footer class="site-footer">
+      <p>僅限本機使用</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package secondhand.product_upload.v1;
+
+message ProductImage {
+  string url = 1;
+  uint32 position = 2;
+  bool cover = 3;
+}
+
+message Money {
+  string currency_code = 1;
+  string amount = 2;
+}
+
+message AttributeValue {
+  string field_id = 1;
+  string value = 2;
+  repeated string values = 3;
+}
+
+message ProductSubmission {
+  uint32 contract_version = 1;
+  uint32 field_schema_version = 2;
+  string submission_id = 3;
+  string locale = 4;
+  string title = 5;
+  string description = 6;
+  repeated ProductImage images = 7;
+  Money price = 8;
+  repeated AttributeValue attributes = 9;
+  uint64 submitted_at_ms = 10;
+}

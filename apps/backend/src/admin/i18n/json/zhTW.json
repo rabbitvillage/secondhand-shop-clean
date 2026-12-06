@@ -1,0 +1,215 @@
+{
+  "general": {
+    "store": "寄售所"
+  },
+  "metadata": {
+    "header": "補充資料",
+    "edit": {
+      "header": "編輯補充資料",
+      "description": "編輯此筆資料的補充資訊，例如衣況、尺寸、瑕疵或來源備註。",
+      "successToast": "補充資料已成功更新。",
+      "labels": {
+        "key": "欄位",
+        "value": "內容"
+      }
+    }
+  },
+  "actions": {
+    "create": "新增",
+    "publish": "上架",
+    "unpublish": "下架"
+  },
+  "app": {
+    "menus": {
+      "store": {
+        "label": "寄售所",
+        "storeSettings": "寄售所設定"
+      }
+    },
+    "nav": {
+      "main": {
+        "store": "寄售所",
+        "storeSettings": "寄售所設定"
+      }
+    },
+    "search": {
+      "description": "搜尋寄售所資料，包括商品、訂單、會員與庫存。",
+      "groups": {
+        "product": "商品",
+        "productVariant": "商品款式",
+        "productType": "商品型別",
+        "productTag": "商品標籤",
+        "collection": "寄售系列",
+        "customer": "會員",
+        "customerGroup": "會員群組"
+      }
+    },
+    "keyboardShortcuts": {
+      "navigation": {
+        "goToProducts": "商品",
+        "goToCollections": "寄售系列",
+        "goToCustomers": "會員",
+        "goToCustomerGroups": "會員群組"
+      }
+    }
+  },
+  "products": {
+    "domain": "商品",
+    "list": {
+      "noRecordsMessage": "新增第一件商品，開始建立貼身私物寄售。"
+    },
+    "edit": {
+      "header": "編輯商品",
+      "description": "編輯商品細節、圖片、價格、庫存與補充資料。",
+      "successToast": "商品 {{title}} 已成功更新。"
+    },
+    "create": {
+      "title": "新增商品",
+      "description": "新增一件貼身私物。",
+      "header": "基本資料",
+      "tabs": {
+        "details": "商品細節",
+        "organize": "分類整理",
+        "variants": "款式",
+        "inventory": "庫存"
+      },
+      "variants": {
+        "subHeadingTitle": "這件商品有多個款式",
+        "subHeadingDescription": "取消勾選時，系統會為此商品建立預設款式",
+        "productVariants": {
+          "label": "商品款式",
+          "hint": "此排序會影響款式在前台的顯示順序。"
+        },
+        "productOptions": {
+          "label": "商品選項",
+          "hint": "定義商品的選項，例如尺寸、顏色、版型或材質。"
+        }
+      },
+      "successToast": "商品 {{title}} 已成功建立。"
+    },
+    "deleteWarning": "您即將刪除商品 {{title}}。此操作無法復原。",
+    "attributes": "商品屬性",
+    "editAttributes": "編輯商品屬性",
+    "media": {
+      "label": "商品圖片",
+      "editHint": "新增商品圖片，以便在前台展示實際狀態。",
+      "uploadImagesLabel": "上傳商品圖片",
+      "emptyState": {
+        "header": "尚無商品圖片",
+        "description": "新增圖片以展示商品正面、背面、細節與瑕疵。",
+        "action": "新增圖片"
+      },
+      "selectToAdd": "將商品圖片新增到款式。若要新增新圖片，請先將圖片新增到商品。"
+    },
+    "variantCount_one": "{{count}} 個款式",
+    "variantCount_other": "{{count}} 個款式",
+    "deleteVariantWarning": "您即將刪除款式 {{title}}。此操作無法復原。",
+    "columns": {
+      "product_display": "商品",
+      "variants_count": "款式",
+      "collection": "寄售系列"
+    },
+    "fields": {
+      "title": {
+        "label": "商品名稱",
+        "hint": "為商品提供清楚易辨識的名稱，例如品牌、版型、顏色或特色。",
+        "placeholder": "純棉無痕三角內褲"
+      },
+      "subtitle": {
+        "label": "副標",
+        "placeholder": "單件寄售"
+      },
+      "description": {
+        "label": "商品描述",
+        "hint": "描述衣況、版型、尺寸、材質、瑕疵與穿搭情境。",
+        "placeholder": "保存良好，袖口有輕微使用痕跡，適合春秋外搭。"
+      },
+      "type": {
+        "label": "型別"
+      },
+      "collection": {
+        "label": "寄售系列"
+      },
+      "options": {
+        "label": "商品選項",
+        "hint": "選項可用於尺寸、顏色、版型或其他你之後規劃的型別。",
+        "add": "新增選項",
+        "optionTitlePlaceholder": "尺寸",
+        "variantionsPlaceholder": "S，M，L"
+      },
+      "variants": {
+        "label": "商品款式",
+        "hint": "貼身私物通常是一物一件；若沒有多款式，可維持單一預設款式。"
+      }
+    },
+    "variant": {
+      "edit": {
+        "header": "編輯款式",
+        "success": "商品款式已成功更新"
+      },
+      "create": {
+        "header": "款式詳細資訊"
+      },
+      "deleteWarning": "您確定要刪除此款式嗎？"
+    },
+    "options": {
+      "deleteWarning": "您即將刪除商品選項：{{title}}。此操作無法復原。"
+    },
+    "organization": {
+      "header": "分類整理"
+    },
+    "stock": {
+      "heading": "管理商品庫存等級和地點",
+      "description": "更新商品所有款式的庫存數量。"
+    },
+    "toasts": {
+      "delete": {
+        "success": {
+          "header": "商品已刪除",
+          "description": "{{title}} 已成功刪除。"
+        },
+        "error": {
+          "header": "刪除商品失敗"
+        }
+      }
+    }
+  },
+  "collections": {
+    "domain": "寄售系列",
+    "subtitle": "將商品整理成寄售系列。",
+    "createCollection": "建立寄售系列",
+    "createCollectionHint": "建立新的寄售系列來整理商品。",
+    "editCollection": "編輯寄售系列",
+    "deleteWarning": "您即將刪除寄售系列 {{title}}。此操作無法復原。",
+    "products": {
+      "list": {
+        "noRecordsMessage": "寄售系列中沒有商品。"
+      }
+    }
+  },
+  "categories": {
+    "subtitle": "將商品整理成分類，並管理分類的排序與階層。",
+    "create": {
+      "hint": "建立新的分類來整理商品。"
+    },
+    "products": {
+      "add": {
+        "disabledTooltip": "這件商品已在此分類中。"
+      }
+    }
+  },
+  "customers": {
+    "domain": "會員",
+    "groups": {
+      "domain": "會員群組"
+    }
+  },
+  "custom": {
+    "secondhand": {
+      "brand": "示範寄售商店",
+      "productTypeNote": "商品型別目前保留空白，等待後續規劃。",
+      "imageHostNote": "正式商品圖片將使用 VPS 自有圖床，Medusa 僅保存圖片網址。",
+      "paymentPausedNote": "金流暫緩，前台以詢問購買與保留清單為主。"
+    }
+  }
+}

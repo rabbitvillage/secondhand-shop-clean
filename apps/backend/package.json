@@ -1,0 +1,71 @@
+{
+  "name": "@secondhand/backend",
+  "version": "0.0.1",
+  "description": "Medusa backend for a secondhand clothing storefront.",
+  "author": "rabbitvillage",
+  "license": "MIT",
+  "keywords": [
+    "sqlite",
+    "postgres",
+    "typescript",
+    "ecommerce",
+    "headless",
+    "medusa"
+  ],
+  "scripts": {
+    "build": "medusa build",
+    "start": "medusa start",
+    "dev": "medusa develop",
+    "seed": "medusa exec ./src/migration-scripts/initial-data-seed.ts",
+    "seed:local-baseline": "medusa exec ./src/scripts/local-baseline-seed.ts",
+    "seed:test-products": "medusa exec ./src/migration-scripts/test-clothing-products-seed.ts",
+    "localize:storefront-data": "medusa exec ./src/migration-scripts/storefront-copy-zh-hant.ts",
+    "sync:product-categories": "medusa exec ./src/scripts/sync-product-categories.ts",
+    "configure:sales-currencies": "medusa exec ./src/migration-scripts/configure-sales-currencies.ts",
+    "configure:checkout-fulfillment": "medusa exec ./src/migration-scripts/configure-checkout-fulfillment.ts",
+    "configure:telegram-webhook": "medusa exec ./src/migration-scripts/configure-telegram-webhook.ts",
+    "smoke:product-upload": "medusa exec ./src/migration-scripts/product-upload-smoke.ts",
+    "lint": "medusa lint",
+    "test:integration:http": "TEST_TYPE=integration:http NODE_OPTIONS=--experimental-vm-modules jest --silent=false --runInBand --forceExit",
+    "test:integration:modules": "TEST_TYPE=integration:modules NODE_OPTIONS=--experimental-vm-modules jest --silent=false --runInBand --forceExit",
+    "test:unit": "TEST_TYPE=unit NODE_OPTIONS=--experimental-vm-modules jest --silent --runInBand --forceExit"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "2.17.2",
+    "@medusajs/admin-shared": "2.17.2",
+    "@medusajs/caching": "2.17.2",
+    "@medusajs/caching-redis": "2.17.2",
+    "@medusajs/cli": "2.17.2",
+    "@medusajs/dashboard": "2.17.2",
+    "@medusajs/draft-order": "2.17.2",
+    "@medusajs/framework": "2.17.2",
+    "@medusajs/medusa": "2.17.2",
+    "@medusajs/ui": "4.1.19",
+    "@aws-sdk/client-s3": "^3.1083.0",
+    "@tanstack/react-query": "5.64.2",
+    "react-i18next": "13.5.0",
+    "react-router-dom": "6.30.4",
+    "zod": "4.2.0"
+  },
+  "devDependencies": {
+    "@medusajs/test-utils": "2.17.2",
+    "@swc/core": "^1.7.28",
+    "@swc/jest": "^0.2.36",
+    "@types/jest": "^29.5.13",
+    "@types/node": "^20.12.11",
+    "@types/react": "^18.3.2",
+    "@types/react-dom": "^18.2.25",
+    "jest": "^29.7.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "4.2.0",
+    "typescript": "^5.6.2",
+    "vite": "^6.4.3",
+    "yalc": "^1.0.0-pre.53"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
